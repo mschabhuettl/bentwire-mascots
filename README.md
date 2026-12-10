@@ -1,0 +1,130 @@
+<div align="center">
+
+# bentwire-mascots
+
+**Mascots of free software projects, drawn anew as characters for [bentwire](https://github.com/mschabhuettl/bentwire).**
+
+[![Latest release](https://img.shields.io/github/v/release/mschabhuettl/bentwire-mascots)](https://github.com/mschabhuettl/bentwire-mascots/releases/latest)
+[![bentwire](https://img.shields.io/badge/needs-bentwire%200.13.0-blue)](https://github.com/mschabhuettl/bentwire)
+[![Licence: per character](https://img.shields.io/badge/licence-per%20character-lightgrey)](#licences)
+
+</div>
+
+> **Not endorsed by the projects.** These characters are fan drawings of the projects'
+> mascots. The Rust project, the Linux kernel community, the Go project and the creators
+> of the mascots do not endorse, sponsor or support bentwire or this pack, and nothing
+> here is official artwork of any of them. No logo or wordmark of any project is used.
+> If you speak for one of the projects or creators and want a character changed or
+> removed, please [open an issue](https://github.com/mschabhuettl/bentwire-mascots/issues).
+
+The `mascots` character pack for [bentwire](https://github.com/mschabhuettl/bentwire):
+three mascots, each in a modern (anti-aliased) and a retro (16 colours, hard edges)
+version, with the full bentwire animation set, a talking mouth and sounds. Every character
+is a new drawing made by code: a vector rig in `src/<id>/` draws every pose, and
+`cargo run --release` writes the `.bwc` files. No existing picture of a mascot was copied,
+traced or used as a template; the rigs follow a written description of each character.
+
+## Contents
+
+- [Gallery](#gallery)
+- [Licences](#licences)
+- [Not included](#not-included)
+- [Install](#install)
+- [Regenerate](#regenerate)
+
+## Gallery
+
+Every character in its rest pose, at 1x (shown scaled to one height). The images and this
+table are made from the `.bwc` files by bentwire's `scripts/gallery.sh` (with
+`BENTWIRE_CLASSICS` pointing here) and are reproducible byte for byte.
+
+<!-- gallery:start -->
+<table>
+<tr>
+<td align="center" valign="bottom"><img src="gallery/ferris.png" height="100" alt="Ferris (Rust mascot)"><br><b>Ferris</b><br><code>ferris</code><br><sub>agent, Rust mascot</sub></td>
+<td align="center" valign="bottom"><img src="gallery/ferris-retro.png" height="100" alt="Ferris (Rust mascot, retro)"><br><b>Ferris</b><br><code>ferris-retro</code><br><sub>agent, Rust mascot (retro)</sub></td>
+<td align="center" valign="bottom"><img src="gallery/tux.png" height="100" alt="Tux (Linux mascot)"><br><b>Tux</b><br><code>tux</code><br><sub>agent, Linux mascot</sub></td>
+<td align="center" valign="bottom"><img src="gallery/tux-retro.png" height="100" alt="Tux (Linux mascot, retro)"><br><b>Tux</b><br><code>tux-retro</code><br><sub>agent, Linux mascot (retro)</sub></td>
+<td align="center" valign="bottom"><img src="gallery/gopher.png" height="100" alt="Gopher (Go mascot)"><br><b>Gopher</b><br><code>gopher</code><br><sub>agent, Go mascot</sub></td>
+</tr>
+<tr>
+<td align="center" valign="bottom"><img src="gallery/gopher-retro.png" height="100" alt="Gopher (Go mascot, retro)"><br><b>Gopher</b><br><code>gopher-retro</code><br><sub>agent, Go mascot (retro)</sub></td>
+</tr>
+</table>
+<!-- gallery:end -->
+
+## Licences
+
+Each character has its own licence; its `LICENSE` file (also in [LICENSES/](LICENSES))
+holds the credit and the full licence text. The generator code (`src/`, scripts) is
+[MIT](LICENSE). The research behind this table read each project's and creator's own
+statements (fetched 2026-12-10); the Sources column links them.
+
+| Character | Creator of the mascot | Terms of the mascot | This pack's drawing | Credit | Sources |
+|---|---|---|---|---|---|
+| **Ferris** (`ferris`) | Karen Rustad Tölva | Dedicated to the public domain (CC0 1.0) | [CC0 1.0](LICENSES/ferris.txt) | Ferris the Rustacean by Karen Rustad Tölva (courtesy) | [rustacean.net](https://rustacean.net/); [Rust trademark policy](https://rustfoundation.org/policy/rust-trademark-policy/) (covers "Rust", "Cargo" and the logos, not Ferris) |
+| **Tux** (`tux`) | Larry Ewing, with The GIMP (1996) | "Permission to use and/or modify this image is granted provided you acknowledge me lewing@isc.tamu.edu and The GIMP if someone asks." | [CC0 1.0 for our own work, with the acknowledgement](LICENSES/tux.txt) | Tux was originally drawn by Larry Ewing (lewing@isc.tamu.edu) using The GIMP | [Ewing's page (archived 2024-01-12)](https://web.archive.org/web/20240112082933/https://isc.tamu.edu/~lewing/linux/); [kernel COPYING-logo](https://kernel.org/doc/Documentation/images/COPYING-logo); [The Linux Foundation on the Linux mark and Tux](https://www.linuxfoundation.org/legal/the-linux-mark) |
+| **Gopher** (`gopher`) | Renee French | The design is licensed CC BY 4.0 | [CC BY 4.0, changed (redrawn, animated)](LICENSES/gopher.txt) | The Go gopher was designed by Renee French (CC BY 4.0) | [go.dev/brand](https://go.dev/brand); [go.dev/blog/gopher](https://go.dev/blog/gopher); [golang/website doc/gopher/README](https://raw.githubusercontent.com/golang/website/master/_content/doc/gopher/README) |
+
+The names Rust, Linux and Go appear only to say whose mascot a character is; the pack
+and its characters are not named after the projects.
+
+Built with AI assistance. Contains no AI: the drawings are code written with AI help, and
+the characters run without any AI.
+
+## Not included
+
+Mascots checked and left out, and why (same research, same date):
+
+**Would need permission** (not asked; nobody was contacted for this pack):
+
+- **Geeko** (openSUSE chameleon): a registered trademark of SUSE LLC that covers "the
+  Geeko and the logotype"; other uses are reserved
+  ([openSUSE trademark guidelines](https://en.opensuse.org/openSUSE:Trademark_guidelines)).
+  It would need permission from the openSUSE Board.
+- **GNU head**: the artwork is free (GFDL, Free Art, CC BY-SA), but the FSF calls it a
+  trademark of the GNU Project; other uses go through licensing@fsf.org
+  ([gnu.org](https://www.gnu.org/graphics/heckert_gnu.html)).
+
+**Excluded:**
+
+- **Xenia** (the Linux fox): the only statement from the creator's side (1996) reads
+  "all rights reserved. Freely distributable with anything having to do with Linux"; it
+  does not allow changes. Later fan sites mark it CC0 but cite no statement by Alan
+  Mackey ([1997 archive](https://web.archive.org/web/19970517213342/http://www.early.com/~emackey/linux/)).
+- **Pepper and Carrot**: David Revoy prohibits AI derivations of his characters since
+  2026-10-08 ([his notice](https://www.davidrevoy.com/article1178/license-update-ai-derivation-prohibited-on-all-my-art-lore-stories-and-comics));
+  these rigs are written with AI assistance.
+- **Duke** (Java): said to be BSD-licensed since 2006, but Oracle's own Duke repository
+  carries no licence text or copyright line, and Duke's trademark status is unclear
+  ([openjdk/duke](https://github.com/openjdk/duke)). Unsure, so left out.
+
+**Possible later** (share-alike, allowed with CC BY-SA 4.0 for the character; not drawn
+yet): Konqi (KDE), Kiki (Krita), Wilber (GIMP).
+
+## Install
+
+```sh
+bentwire characters install mascots
+```
+
+This needs bentwire 0.13.0 or later. It downloads the latest release, checks its SHA-256
+and unpacks it into `~/.local/share/bentwire/characters/mascots`. A running `bentwired`
+finds the characters at once; `bentwire select ferris` switches. Run the command again to
+update; delete that folder to remove the pack.
+
+## Regenerate
+
+```sh
+cargo run --release              # writes <id>.bwc for every character, here
+cargo run --release -- --folders DIR   # character folders instead, to look at the sheets
+```
+
+The output is byte-identical on every run; `./check.sh --regenerate` (and CI) checks it
+against the committed files, together with the licence files, the README tables, the
+sounds and a load of every character in the released bentwire. The rigs use the
+character rig of `bentwire-convert` (the same as bentwire's own characters), pinned to a
+bentwire release in `Cargo.toml`.
+
+A release is a tag `YYYY.MM.N` with two assets: `bentwire-mascots-<tag>.tar.gz`
+(`git archive --prefix=mascots/ <tag> | gzip -n`) and `sha256sums.txt`.
