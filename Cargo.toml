@@ -7,5 +7,5 @@ description = "Generator of the bentwire mascots pack"
 license = "MIT"
 
 [dependencies]
-bentwire-convert = { git = "https://github.com/mschabhuettl/bentwire", tag = "v0.13.0" }
-bentwire-character = { git = "https://github.com/mschabhuettl/bentwire", tag = "v0.13.0" }
+bentwire-convert = { git = "https://github.com/mschabhuettl/bentwire", tag = "v0.16.0" }
+bentwire-character = { git = "https://github.com/mschabhuettl/bentwire", tag = "v0.16.0" }
