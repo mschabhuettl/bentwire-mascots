@@ -9,7 +9,8 @@
 # 2. Sounds: every FLAC file passes `flac -t` without a warning.
 # 3. Links: every relative link and picture in the Markdown files exists.
 # 4. bentwire: the released daemon lists every character with its label and loads each one
-#    without a warning (bentwired --headless on a private session bus).
+#    without a warning (bentwired --headless on a private session bus); every character
+#    has the animations of bentwire's own characters.
 # 5. With --regenerate: `cargo run --release` writes the committed .bwc files byte for byte.
 # Needs python3 (3.11 or later), flac, unzip, dbus-run-session and the bentwire binaries;
 # --regenerate also needs Rust.
@@ -40,7 +41,17 @@ pack = tomllib.loads((here / "pack.toml").read_text())
 for k in ("name", "licence", "provenance", "description"):
     if not pack.get(k):
         err(f"pack.toml: no {k}")
+unknown = set(pack) - {"name", "licence", "provenance", "description", "products", "labels"}
+if unknown:
+    err(f"pack.toml: unknown keys {sorted(unknown)}")
 ids = sorted(p.stem for p in here.glob("*.bwc"))
+for i, label in pack.get("labels", {}).items():
+    if i not in ids:
+        err(f"pack.toml: labels.{i} has no {i}.bwc")
+    if set(label) - {"name", "product"}:
+        err(f"pack.toml: labels.{i} has unknown keys")
+    if label.get("product") not in pack.get("products", []):
+        err(f"pack.toml: product of {i} is not in products")
 if not ids:
     err("no .bwc files")
 mascots = sorted({i.removesuffix("-retro") for i in ids})
@@ -150,6 +161,20 @@ env -i PATH="$PATH" HOME="$tmp/home" XDG_RUNTIME_DIR="$tmp/run" XDG_DATA_DIRS="$
   LANG=C.UTF-8 BIN="$bin" ROOT="$tmp/root" LOG="$tmp/daemon.log" LIST="$tmp/list.tsv" \
   IDS="$(find "$here" -maxdepth 1 -name '*.bwc' -printf '%f\n' | sed 's/\.bwc$//' | sort | tr '\n' ' ')" \
   dbus-run-session -- bash "$tmp/load.sh" || { cat "$tmp/daemon.log"; exit 1; }
+# Every character has the animations of bentwire's own characters, no more and no fewer.
+python3 -I - "$bin/characters/builtin/wire/character.toml" "$here"/*.bwc <<'PY'
+import sys, tomllib, zipfile
+names = lambda text: sorted(a["name"] for a in tomllib.loads(text)["animations"])
+want = names(open(sys.argv[1]).read())
+bad = 0
+for f in sys.argv[2:]:
+    got = names(zipfile.ZipFile(f).read("character.toml").decode())
+    if got != want:
+        print(f"  FAIL {f}: animations differ from the built-in set: {sorted(set(got) ^ set(want))}")
+        bad += 1
+print(f"  {len(sys.argv) - 2 - bad} of {len(sys.argv) - 2} characters have the {len(want)} animations of bentwire's own characters")
+sys.exit(1 if bad else 0)
+PY
 want=$(find "$here" -maxdepth 1 -name '*.bwc' | wc -l)
 got=$(cut -f1 "$tmp/list.tsv" | grep -c -x -F -f <(find "$here" -maxdepth 1 -name '*.bwc' -printf '%f\n' | sed 's/\.bwc$//') || true)
 dup=$(cut -f2 "$tmp/list.tsv" | sort | uniq -d | wc -l)
