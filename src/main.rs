@@ -5,13 +5,14 @@
 
 mod ferris;
 mod gopher;
+mod konqi;
 mod licences;
 mod tux;
 
 use bentwire_convert::own::{Design, Style};
 use std::path::PathBuf;
 
-const MASCOTS: [Design; 3] = [ferris::FERRIS, tux::TUX, gopher::GOPHER];
+const MASCOTS: [Design; 4] = [ferris::FERRIS, tux::TUX, gopher::GOPHER, konqi::KONQI];
 
 fn main() {
     let mut folders = false;

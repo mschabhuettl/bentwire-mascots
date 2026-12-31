@@ -11,14 +11,14 @@
 </div>
 
 > **Not endorsed by the projects.** These characters are fan drawings of the projects'
-> mascots. The Rust project, the Linux kernel community, the Go project and the creators
+> mascots. The Rust project, the Linux kernel community, the Go project, KDE and the creators
 > of the mascots do not endorse, sponsor or support bentwire or this pack, and nothing
 > here is official artwork of any of them. No logo or wordmark of any project is used.
 > If you speak for one of the projects or creators and want a character changed or
 > removed, please [open an issue](https://github.com/mschabhuettl/bentwire-mascots/issues).
 
 The `mascots` character pack for [bentwire](https://github.com/mschabhuettl/bentwire):
-three mascots, each in a modern (anti-aliased) and a retro (16 colours, hard edges)
+four mascots, each in a modern (anti-aliased) and a retro (16 colours, hard edges)
 version, with the full bentwire animation set, a talking mouth and sounds. Every character
 is a new drawing made by code: a vector rig in `src/<id>/` draws every pose, and
 `cargo run --release` writes the `.bwc` files. No existing picture of a mascot was copied,
@@ -49,6 +49,8 @@ table are made from the `.bwc` files by bentwire's `scripts/gallery.sh` (with
 </tr>
 <tr>
 <td align="center" valign="bottom"><img src="gallery/gopher-retro.png" height="100" alt="Gopher (Go mascot, retro)"><br><b>Gopher</b><br><code>gopher-retro</code><br><sub>agent, Go mascot (retro)</sub></td>
+<td align="center" valign="bottom"><img src="gallery/konqi.png" height="100" alt="Konqi (KDE mascot)"><br><b>Konqi</b><br><code>konqi</code><br><sub>agent, KDE mascot</sub></td>
+<td align="center" valign="bottom"><img src="gallery/konqi-retro.png" height="100" alt="Konqi (KDE mascot, retro)"><br><b>Konqi</b><br><code>konqi-retro</code><br><sub>agent, KDE mascot (retro)</sub></td>
 </tr>
 </table>
 <!-- gallery:end -->
@@ -57,16 +59,18 @@ table are made from the `.bwc` files by bentwire's `scripts/gallery.sh` (with
 
 Each character has its own licence; its `LICENSE` file (also in [LICENSES/](LICENSES))
 holds the credit and the full licence text. The generator code (`src/`, scripts) is
-[MIT](LICENSE). The research behind this table read each project's and creator's own
-statements (fetched 2026-12-10); the Sources column links them.
+[MIT](LICENSE), except `src/konqi/`: that rig is the description of a share-alike
+drawing and is under [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) like the drawing. The research behind this table read each project's and creator's own
+statements (fetched 2026-12-10; Konqi 2026-12-31); the Sources column links them.
 
 | Character | Creator of the mascot | Terms of the mascot | This pack's drawing | Credit | Sources |
 |---|---|---|---|---|---|
 | **Ferris** (`ferris`) | Karen Rustad Tölva | Dedicated to the public domain (CC0 1.0) | [CC0 1.0](LICENSES/ferris.txt) | Ferris the Rustacean by Karen Rustad Tölva (courtesy) | [rustacean.net](https://rustacean.net/); [Rust trademark policy](https://rustfoundation.org/policy/rust-trademark-policy/) (covers "Rust", "Cargo" and the logos, not Ferris) |
 | **Tux** (`tux`) | Larry Ewing, with The GIMP (1996) | "Permission to use and/or modify this image is granted provided you acknowledge me lewing@isc.tamu.edu and The GIMP if someone asks." | [CC0 1.0 for our own work, with the acknowledgement](LICENSES/tux.txt) | Tux was originally drawn by Larry Ewing (lewing@isc.tamu.edu) using The GIMP | [Ewing's page (archived 2024-01-12)](https://web.archive.org/web/20240112082933/https://isc.tamu.edu/~lewing/linux/); [kernel COPYING-logo](https://kernel.org/doc/Documentation/images/COPYING-logo); [The Linux Foundation on the Linux mark and Tux](https://www.linuxfoundation.org/legal/the-linux-mark) |
 | **Gopher** (`gopher`) | Renee French | The design is licensed CC BY 4.0 | [CC BY 4.0, changed (redrawn, animated)](LICENSES/gopher.txt) | The Go gopher was designed by Renee French (CC BY 4.0) | [go.dev/brand](https://go.dev/brand); [go.dev/blog/gopher](https://go.dev/blog/gopher); [golang/website doc/gopher/README](https://raw.githubusercontent.com/golang/website/master/_content/doc/gopher/README) |
+| **Konqi** (`konqi`) | Stefan Spatz (1999); current design by Tyson Tan | "Licensed under Creative Commons BY-SA, GFDL and LGPL"; "We welcome your own interpretation of the KDE Dragons. There is no limit on art style" | [CC BY-SA 4.0, changed (redrawn, animated)](LICENSES/konqi.txt) | Konqi was designed by Tyson Tan for KDE (CC BY-SA) | [KDE's mascots page](https://community.kde.org/Promo/Material/Mascots); [KDE's description of Konqi](https://community.kde.org/Konqi) |
 
-The names Rust, Linux and Go appear only to say whose mascot a character is; the pack
+The names Rust, Linux, Go and KDE appear only to say whose mascot a character is; the pack
 and its characters are not named after the projects.
 
 Built with AI assistance. Contains no AI: the drawings are code written with AI help, and
@@ -74,7 +78,8 @@ the characters run without any AI.
 
 ## Not included
 
-Mascots checked and left out, and why (same research, same date):
+Mascots checked and left out, and why (same research; fetched 2026-12-10, the BSD
+Daemon, Puffy, Slonik, Glenda, Hexley and the Mozilla dinosaur 2026-12-31):
 
 **Would need permission** (not asked; nobody was contacted for this pack):
 
@@ -85,6 +90,24 @@ Mascots checked and left out, and why (same research, same date):
 - **GNU head**: the artwork is free (GFDL, Free Art, CC BY-SA), but the FSF calls it a
   trademark of the GNU Project; other uses go through licensing@fsf.org
   ([gnu.org](https://www.gnu.org/graphics/heckert_gnu.html)).
+
+- **BSD Daemon** (Beastie): copyright Marshall Kirk McKusick, who allows "personal use
+  within the bounds of good taste"; other uses need his permission
+  ([his statement](https://www.mckusick.com/beastie/mainpage/copyright.html)).
+- **Puffy** (OpenBSD): "anyone be able to use these images to represent OpenBSD in a
+  positive light -- but do not make profit from them"; the page grants use of the
+  images, not changed drawings
+  ([archived 2017-12-22](https://web.archive.org/web/20171222160302/https://www.openbsd.org/art1.html)).
+- **Slonik** (PostgreSQL elephant): a registered trademark; "The marks should not be
+  modified in any way without prior approval"
+  ([PostgreSQL trademark policy](https://www.postgresql.org/about/policies/trademarks/)).
+- **Glenda** (Plan 9 bunny): "Feel free to use these images to make t-shirts and other
+  paraphernalia"; the page says nothing about changed drawings
+  ([9p.io](https://9p.io/plan9/glenda.html)).
+- **Hexley** (Darwin platypus): "I would prefer that the original designs be the ones
+  that you use" ([hexley.com](http://www.hexley.com/license.html)).
+- **Mozilla dinosaur**: "Mozilla Dino" is on Mozilla's
+  [trademark list](https://www.mozilla.org/en-US/foundation/trademarks/list/).
 
 **Excluded:**
 
@@ -100,7 +123,8 @@ Mascots checked and left out, and why (same research, same date):
   ([openjdk/duke](https://github.com/openjdk/duke)). Unsure, so left out.
 
 **Possible later** (share-alike, allowed with CC BY-SA 4.0 for the character; not drawn
-yet): Konqi (KDE), Kiki (Krita), Wilber (GIMP).
+yet): Katie and Kori (KDE, the same terms as Konqi), Kiki (Krita), Kate the Cyber
+Woodpecker (Kate editor), Wilber (GIMP).
 
 ## Install
 

@@ -19,6 +19,10 @@ fn header(d: &Design, style: Style) -> Vec<String> {
             "CC-BY-4.0",
             "the Go gopher was designed by Renee French (CC BY 4.0)",
         ),
+        "konqi" => (
+            "CC-BY-SA-4.0",
+            "Konqi was designed by Tyson Tan for KDE (CC BY-SA)",
+        ),
         id => panic!("{id}: no licence and credit in licences.rs"),
     };
     vec![
@@ -54,6 +58,13 @@ pub const TUX: Provenance = Provenance {
 pub const GOPHER: Provenance = Provenance {
     licence: "CC-BY-4.0",
     licence_text: include_str!("../LICENSES/gopher.txt"),
+    generator: GENERATOR,
+    header,
+};
+
+pub const KONQI: Provenance = Provenance {
+    licence: "CC-BY-SA-4.0",
+    licence_text: include_str!("../LICENSES/konqi.txt"),
     generator: GENERATOR,
     header,
 };
