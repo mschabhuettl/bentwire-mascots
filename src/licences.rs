@@ -15,10 +15,11 @@ fn header(d: &Design, style: Style) -> Vec<String> {
             "CC0-1.0 with the Tux acknowledgement",
             "Tux was originally drawn by Larry Ewing (lewing@isc.tamu.edu) using The GIMP",
         ),
-        _ => (
+        "gopher" => (
             "CC-BY-4.0",
             "the Go gopher was designed by Renee French (CC BY 4.0)",
         ),
+        id => panic!("{id}: no licence and credit in licences.rs"),
     };
     vec![
         format!(

@@ -138,7 +138,7 @@ set -euo pipefail
 pid=$!
 for _ in $(seq 300); do "$BIN/bentwire" status > /dev/null 2>&1 && break; sleep 0.2; done
 "$BIN/bentwire" characters > "$LIST"
-grep -E '^(ferris|tux|gopher)' "$LIST" | cut -f1 | while read -r id; do
+for id in $IDS; do
   "$BIN/bentwire" select "$id"
   "$BIN/bentwire" show --fast > /dev/null
   [ "$("$BIN/bentwire" status | sed -n 's/^character=//p')" = "$id" ] || { echo "  FAIL $id is not selected"; exit 1; }
@@ -148,6 +148,7 @@ wait "$pid"
 SH
 env -i PATH="$PATH" HOME="$tmp/home" XDG_RUNTIME_DIR="$tmp/run" XDG_DATA_DIRS="$tmp/none" \
   LANG=C.UTF-8 BIN="$bin" ROOT="$tmp/root" LOG="$tmp/daemon.log" LIST="$tmp/list.tsv" \
+  IDS="$(find "$here" -maxdepth 1 -name '*.bwc' -printf '%f\n' | sed 's/\.bwc$//' | sort | tr '\n' ' ')" \
   dbus-run-session -- bash "$tmp/load.sh" || { cat "$tmp/daemon.log"; exit 1; }
 want=$(find "$here" -maxdepth 1 -name '*.bwc' | wc -l)
 got=$(cut -f1 "$tmp/list.tsv" | grep -c -x -F -f <(find "$here" -maxdepth 1 -name '*.bwc' -printf '%f\n' | sed 's/\.bwc$//') || true)
