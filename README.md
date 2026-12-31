@@ -70,6 +70,13 @@ statements (fetched 2026-12-10; Konqi 2026-12-31); the Sources column links them
 | **Gopher** (`gopher`) | Renee French | The design is licensed CC BY 4.0 | [CC BY 4.0, changed (redrawn, animated)](LICENSES/gopher.txt) | The Go gopher was designed by Renee French (CC BY 4.0) | [go.dev/brand](https://go.dev/brand); [go.dev/blog/gopher](https://go.dev/blog/gopher); [golang/website doc/gopher/README](https://raw.githubusercontent.com/golang/website/master/_content/doc/gopher/README) |
 | **Konqi** (`konqi`) | Stefan Spatz (1999); current design by Tyson Tan | "Licensed under Creative Commons BY-SA, GFDL and LGPL"; "We welcome your own interpretation of the KDE Dragons. There is no limit on art style" | [CC BY-SA 4.0, changed (redrawn, animated)](LICENSES/konqi.txt) | Konqi was designed by Tyson Tan for KDE (CC BY-SA) | [KDE's mascots page](https://community.kde.org/Promo/Material/Mascots); [KDE's description of Konqi](https://community.kde.org/Konqi) |
 
+For Konqi, three things are not established. KDE's page names no version of CC BY-SA;
+this pack uses 4.0, which the KDE community wiki states for its own content. No statement
+by KDE or Tyson Tan against drawings made with AI assistance was found (KDE's mascot
+pages, tysontan.com, and KDE's discussion of an AI policy, which had adopted none by
+September 2026); his Chinese site tai3.cn could not be reached and is unchecked. And
+nobody at KDE was asked.
+
 The names Rust, Linux, Go and KDE appear only to say whose mascot a character is; the pack
 and its characters are not named after the projects.
 
