@@ -12,6 +12,8 @@
 #    without a warning (bentwired --headless on a private session bus); every character
 #    has the animations of bentwire's own characters.
 # 5. With --regenerate: `cargo run --release` writes the committed .bwc files byte for byte.
+# 6. With BENTWIRE_GALLERY=<bentwire's target/release/examples/gallery>: gallery/ holds
+#    exactly the pictures that example draws from the .bwc files (CI does not build it).
 # Needs python3 (3.11 or later), flac, unzip, dbus-run-session and the bentwire binaries;
 # --regenerate also needs Rust.
 set -euo pipefail
@@ -193,5 +195,14 @@ if [ "${1:-}" = --regenerate ]; then
   done
   [ "$(find "$tmp/gen" -name '*.bwc' | wc -l)" = "$want" ] || { echo "  FAIL a fresh run writes other files"; exit 1; }
   echo "  $want .bwc files byte-identical with a fresh run"
+fi
+
+if [ -n "${BENTWIRE_GALLERY:-}" ]; then
+  echo "6. gallery"
+  "$BENTWIRE_GALLERY" "$here" "$tmp/gallery" > /dev/null
+  diff -r "$here/gallery" "$tmp/gallery" || { echo "  FAIL gallery/ is not what bentwire's gallery example draws from the .bwc files"; exit 1; }
+  echo "  gallery/ is byte-identical with a fresh run of bentwire's gallery example"
+else
+  echo "6. gallery: not checked (set BENTWIRE_GALLERY to bentwire's gallery example)"
 fi
 echo "all checks passed"
