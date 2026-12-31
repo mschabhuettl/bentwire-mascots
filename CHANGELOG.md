@@ -6,6 +6,20 @@ All notable changes to the mascots pack are documented here. The format follows
 
 ## [Unreleased]
 
+## [2026.12.1] - 2026-12-31
+
+Requires bentwire 0.13.0 or later; checked with bentwire 0.17.0. 8 characters; the six
+earlier `.bwc` files are unchanged.
+
+### Added
+
+- Konqi, the KDE dragon (`konqi`, `konqi-retro`): a new drawing by code from KDE's written
+  description, CC BY-SA 4.0. He wags his tail when idle and pleased, hops with a little
+  roar when surprised and sleeps with his head sunk onto his scarf.
+- README, "Not included": the BSD Daemon, Puffy, Slonik, Glenda, Hexley and the Mozilla
+  dinosaur, each with the statement that keeps it out.
+- This changelog.
+
 ### Changed
 
 - The generator uses the character rig of bentwire 0.17.0. Every `.bwc` is unchanged: it
@@ -23,5 +37,6 @@ All notable changes to the mascots pack are documented here. The format follows
 First release. Requires bentwire 0.13.0 or later. Ferris, Tux and the Go gopher, each
 modern and retro, drawn anew by code.
 
-[Unreleased]: https://github.com/mschabhuettl/bentwire-mascots/compare/2026.12.0...HEAD
+[Unreleased]: https://github.com/mschabhuettl/bentwire-mascots/compare/2026.12.1...HEAD
+[2026.12.1]: https://github.com/mschabhuettl/bentwire-mascots/releases/tag/2026.12.1
 [2026.12.0]: https://github.com/mschabhuettl/bentwire-mascots/releases/tag/2026.12.0
