@@ -1,0 +1,27 @@
+# Changelog
+
+All notable changes to the mascots pack are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions are calendar versions
+`YYYY.MM.N`.
+
+## [Unreleased]
+
+### Changed
+
+- The generator uses the character rig of bentwire 0.17.0. Every `.bwc` is unchanged: it
+  regenerates all six byte-identically.
+- `check.sh` loads every character of the pack in the released bentwire (before, the
+  three mascots were named in the script), checks the keys and labels of `pack.toml`,
+  and checks that every character has the 81 animations of bentwire's own characters.
+  With `BENTWIRE_GALLERY` it also compares `gallery/` with a fresh run of bentwire's
+  gallery example.
+- CI checks the pack with the released bentwire 0.17.0, and every Monday with the newest
+  bentwire release.
+
+## [2026.12.0] - 2026-12-11
+
+First release. Requires bentwire 0.13.0 or later. Ferris, Tux and the Go gopher, each
+modern and retro, drawn anew by code.
+
+[Unreleased]: https://github.com/mschabhuettl/bentwire-mascots/compare/2026.12.0...HEAD
+[2026.12.0]: https://github.com/mschabhuettl/bentwire-mascots/releases/tag/2026.12.0
