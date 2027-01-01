@@ -6,6 +6,11 @@ All notable changes to the mascots pack are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Konqi's licence note names both dates on which KDE's page was read; the README links
+  KDE's rule for its logo.
+
 ## [2027.01.0] - 2027-01-02
 
 Requires bentwire 0.13.0 or later; checked with bentwire 0.20.0. 8 characters; `tux` and
@@ -13,8 +18,8 @@ Requires bentwire 0.13.0 or later; checked with bentwire 0.20.0. 8 characters; `
 
 ### Changed
 
-- Ferris and the Gopher no longer wear an eyebrow in neutral poses: neither mascot has
-  eyebrows. A brow still appears where a pose raises, lowers or tilts it.
+- Ferris and the Gopher no longer wear an eyebrow in neutral poses: the descriptions
+  the rigs follow mention no eyebrows. A brow still appears where a pose raises, lowers or tilts it.
 - Konqi's licence note and the README say where KDE's sentence welcoming "your own
   interpretation" stands (the section on uploading artwork to KDE's wiki page), and that
   KDE publishes a rule for its logo and none that names its mascots.

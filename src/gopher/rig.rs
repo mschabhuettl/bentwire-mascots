@@ -352,7 +352,7 @@ fn gopher(r: &Rig, out: &mut Vec<Shape>, retro: bool) {
     ));
     // The big eyes, then the muzzle over their inner lower edge, and the nose; the curl
     // wiggles the nose.
-    // The gopher has no eyebrows: the brow of parts::eyes (the last shape of each eye)
+    // No eyebrows are described for the gopher: the brow of parts::eyes (the last shape of each eye)
     // is drawn only when the pose moves it.
     let mut eyes = Vec::new();
     parts::eyes(&EyeFrame(r), &mut eyes, retro, FUR);

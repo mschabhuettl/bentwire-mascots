@@ -283,7 +283,7 @@ pub fn shapes(p: &Pose, retro: bool) -> Vec<Shape> {
             out.push(Shape::Disc(e, 5.0 * ws, MAIN));
         }
     }
-    // Ferris has no eyebrows: the brow of parts::eyes (the last shape of each eye) is
+    // No eyebrows are described for Ferris: the brow of parts::eyes (the last shape of each eye) is
     // drawn only when the pose moves it.
     let mut eyes = Vec::new();
     parts::eyes(&r, &mut eyes, retro, MAIN);
