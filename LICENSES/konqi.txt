@@ -4,9 +4,9 @@ Konqi is the mascot of the KDE community. His first version is by Stefan Spatz (
 current design is by Tyson Tan. KDE's page on its mascots
 (https://community.kde.org/Promo/Material/Mascots, read 2026-12-31) says of Tyson Tan's
 artworks: "Licensed under Creative Commons BY-SA, GFDL and LGPL" and "Credit is welcomed
-but not required", and of drawings by others: "We welcome your own interpretation of the
-KDE Dragons. There is no limit on art style, and you don't need to follow Tyson Tan's
-design strictly." The page names no version of the licence; this drawing uses version 4.0
+but not required", and of drawings uploaded to that page: "We welcome your own
+interpretation of the KDE Dragons. There is no limit on art style, and you don't need to
+follow Tyson Tan's design strictly." The page names no version of the licence; this drawing uses version 4.0
 (https://creativecommons.org/licenses/by-sa/4.0/), the one the KDE community wiki states
 for its content.
 

@@ -6,6 +6,12 @@ All notable changes to the mascots pack are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Konqi's licence note and the README say where KDE's sentence welcoming "your own
+  interpretation" stands (the section on uploading artwork to KDE's wiki page), and that
+  KDE publishes a rule for its logo and none that names its mascots.
+
 ## [2026.12.1] - 2026-12-31
 
 Requires bentwire 0.13.0 or later; checked with bentwire 0.17.0. 8 characters; the six
