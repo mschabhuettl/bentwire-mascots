@@ -2,14 +2,15 @@ Wilber (bentwire mascots pack)
 
 Wilber is the creature GIMP calls its mascot and logo. He was first drawn by Tuomas
 Kuosmanen (tigert) in 1997; the current version is by Aryeom Han. GIMP's guidelines for
-it (https://gitlab.gnome.org/GNOME/gimp-data/-/blob/main/images/logo/README.md, as of
-commit d9510653, read 2027-01-01) say: "we welcome anyone else to make their own version
+it (images/logo/README.md in GIMP's gimp-data repository,
+https://gitlab.gnome.org/GNOME/gimp-data/-/blob/d951065324959c490a10398678be640c33fd5a2f/images/logo/README.md,
+read 2027-01-01) say: "we welcome anyone else to make their own version
 of Wilber (the name of our logo/mascot), or even modify our logo for their use case if
 they wish so (our logo is CC by-sa 4.0). Yet when reusing or modifying our logo, we ask
 of people not to pretend to be the GIMP team if you are not." and "The files are licensed
 under Creative Commons Attribution-ShareAlike 4.0 International". GIMP's website
 (https://www.gimp.org/about/linking.html, read 2027-01-01) says of its images: "you must
-mention the author when cited ('GIMP team' otherwise), the license and any modified
+mention the author when cited (“GIMP team” otherwise), the license and any modified
 version must be released in a compatible license."
 
 This character is a version of Wilber of our own, made by code for bentwire. It is not

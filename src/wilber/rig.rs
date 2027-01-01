@@ -4,7 +4,7 @@
 //! grey-brown face, eyes with a white, a black iris and a light reflection, a black nose
 //! with a light reflection, a brush with a wooden handle, a metal ferrule and bristles that
 //! carry paint of any colour, and "its smile and friendliness". Invented here: everything
-//! else, that is the upright pear-shaped body with a lighter belly, the two ears (wiggled
+//! else, that is the upright pear-shaped body with a lighter belly, the two ears (moved
 //! by the pose's curl), the lighter muzzle, arms, feet, and the place of the brush, tucked
 //! behind the ear on the screen left. Every measure is in canvas units of the 128 x 128
 //! canvas, y down, before [`ZOOM`].
@@ -348,11 +348,12 @@ fn head(r: &Rig, out: &mut Vec<Shape>, retro: bool, ink: f64) {
     let p = &r.p;
     let ws = r.ws;
     brush(r, out, ink);
-    // Ears: upright leaves, wiggled outward and back by the pose's curl.
+    // Ears: upright leaves; the pose's curl moves both tips outward (positive) or inward
+    // and lowers them.
     let wig = p.curl / 8.0;
     for s in [-1.0, 1.0] {
         let q = |u: f64, v: f64| r.h(s * u, v);
-        let tip = (20.0 + wig * s, -25.0 + wig.abs() * 0.4);
+        let tip = (20.0 + wig, -25.0 + wig.abs() * 1.2);
         let ear = vec![
             q(8.0, -12.0),
             q(11.0, -19.0),
@@ -421,11 +422,12 @@ pub fn mouth_shapes(t: u8, retro: bool) -> Vec<Shape> {
     parts::mouth_picture(t, retro, PALE, ZOOM, MOUTH)
 }
 
-/// The tray icon: the head with its ears, from `origin` at `k` pixels per unit.
+/// The tray icon: the head with its ears and without the brush, which lies outside this
+/// view, from `origin` at `k` pixels per unit.
 pub fn icon_view(_retro: bool) -> (P, f64) {
     let r = Rig::new(&REST);
     let head = r.t(r.head);
-    let side = 2.0 * (HEAD_RX + 3.0) * ZOOM;
+    let side = 2.0 * (HEAD_RX + 0.8) * ZOOM;
     (
         (head.0 - side / 2.0, head.1 - side / 2.0 - 5.0),
         32.0 / side,

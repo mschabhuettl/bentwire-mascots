@@ -4,7 +4,7 @@
 //! [`bentwire_convert::own`] as `wilber` (modern) and `wilber-retro` (16-colour indexed
 //! sheets: 14 colours and transparent). His own touches on the shared animation table: he
 //! wiggles his ears when idle and when pleased, hops with a yip when surprised, and sleeps
-//! with his head sunk and his ears down.
+//! with his head sunk and his ears out and down.
 //!
 //! This file is licensed CC BY-SA 4.0 like the drawing it describes (LICENSES/wilber.txt).
 
@@ -63,7 +63,7 @@ fn info(style: Style) -> Vec<Info> {
     }
 }
 
-/// A wiggle of the ears to `curl`, the head tilting along.
+/// The ears out (positive `curl`) or in, the head tilting along.
 fn wiggle(curl: f64, eyes: Eyes) -> Pose {
     pose(|p| {
         p.curl = curl;
@@ -86,7 +86,7 @@ fn hop(dy: f64, coil: f64) -> Pose {
 }
 
 /// Idle1_3 wiggles the ears, Pleased and Congratulate wiggle along, Surprised hops, Alert
-/// and GetAttention yip, and Wilber sleeps with his head sunk and his ears down.
+/// and GetAttention yip, and Wilber sleeps with his head sunk and his ears out and down.
 fn adapt(anims: &mut [Anim]) {
     let wiggling = rest(80)
         .to(wiggle(-24.0, Eyes::Open), 1, 110)
