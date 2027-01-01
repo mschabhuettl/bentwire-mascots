@@ -11,6 +11,9 @@ All notable changes to the mascots pack are documented here. The format follows
 - Konqi's licence note and the README say where KDE's sentence welcoming "your own
   interpretation" stands (the section on uploading artwork to KDE's wiki page), and that
   KDE publishes a rule for its logo and none that names its mascots.
+- The generator uses the character rig of bentwire 0.20.0, and CI checks the pack with
+  the released bentwire 0.20.0. Every `.bwc` is unchanged: it is byte-identical with the
+  one written with 0.17.0.
 
 ## [2026.12.1] - 2026-12-31
 

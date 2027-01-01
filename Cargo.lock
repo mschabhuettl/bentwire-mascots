@@ -10,8 +10,8 @@ checksum = "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa"
 
 [[package]]
 name = "agent-formats"
-version = "0.17.0"
-source = "git+https://github.com/mschabhuettl/bentwire?tag=v0.17.0#20c31fb0c7e02315d3ae0dd924fbabedd645f27d"
+version = "0.20.0"
+source = "git+https://github.com/mschabhuettl/bentwire?tag=v0.20.0#2823b68094054b94770a1bb95a23075c5e06fac3"
 dependencies = [
  "thiserror",
 ]
@@ -24,8 +24,8 @@ checksum = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
 
 [[package]]
 name = "bentwire-character"
-version = "0.17.0"
-source = "git+https://github.com/mschabhuettl/bentwire?tag=v0.17.0#20c31fb0c7e02315d3ae0dd924fbabedd645f27d"
+version = "0.20.0"
+source = "git+https://github.com/mschabhuettl/bentwire?tag=v0.20.0#2823b68094054b94770a1bb95a23075c5e06fac3"
 dependencies = [
  "claxon",
  "crc32fast",
@@ -42,8 +42,8 @@ dependencies = [
 
 [[package]]
 name = "bentwire-convert"
-version = "0.17.0"
-source = "git+https://github.com/mschabhuettl/bentwire?tag=v0.17.0#20c31fb0c7e02315d3ae0dd924fbabedd645f27d"
+version = "0.20.0"
+source = "git+https://github.com/mschabhuettl/bentwire?tag=v0.20.0#2823b68094054b94770a1bb95a23075c5e06fac3"
 dependencies = [
  "agent-formats",
  "bentwire-character",
