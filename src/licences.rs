@@ -23,6 +23,10 @@ fn header(d: &Design, style: Style) -> Vec<String> {
             "CC-BY-SA-4.0",
             "Konqi was designed by Tyson Tan for KDE (CC BY-SA)",
         ),
+        "wilber" => (
+            "CC-BY-SA-4.0",
+            "Wilber, the GIMP mascot, was created by Tuomas Kuosmanen; current version by Aryeom Han (CC BY-SA 4.0); not by the GIMP team",
+        ),
         id => panic!("{id}: no licence and credit in licences.rs"),
     };
     vec![
@@ -65,6 +69,13 @@ pub const GOPHER: Provenance = Provenance {
 pub const KONQI: Provenance = Provenance {
     licence: "CC-BY-SA-4.0",
     licence_text: include_str!("../LICENSES/konqi.txt"),
+    generator: GENERATOR,
+    header,
+};
+
+pub const WILBER: Provenance = Provenance {
+    licence: "CC-BY-SA-4.0",
+    licence_text: include_str!("../LICENSES/wilber.txt"),
     generator: GENERATOR,
     header,
 };

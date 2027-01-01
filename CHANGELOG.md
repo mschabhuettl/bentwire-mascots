@@ -6,6 +6,12 @@ All notable changes to the mascots pack are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Wilber, GIMP's mascot, as a figure of our own (`wilber`, `wilber-retro`), CC BY-SA 4.0:
+  only the features GIMP's logo guidelines name in words are taken over, the rest is
+  invented; no picture of Wilber was used.
+
 ### Changed
 
 - Konqi's licence note names both dates on which KDE's page was read; the README links
