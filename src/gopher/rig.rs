@@ -8,7 +8,7 @@
 //! canvas units of the 128 x 128 canvas, y down, before [`ZOOM`].
 
 use bentwire_convert::own::parts::{self, Body, EDGE};
-use bentwire_convert::own::pose::{Mouth, Pose, REST, dir};
+use bentwire_convert::own::pose::{Brows, Mouth, Pose, REST, dir};
 use bentwire_convert::own::raster::{P, Role, Shape};
 
 const CX: f64 = 64.0;
@@ -352,7 +352,15 @@ fn gopher(r: &Rig, out: &mut Vec<Shape>, retro: bool) {
     ));
     // The big eyes, then the muzzle over their inner lower edge, and the nose; the curl
     // wiggles the nose.
-    parts::eyes(&EyeFrame(r), out, retro, FUR);
+    // The gopher has no eyebrows: the brow of parts::eyes (the last shape of each eye)
+    // is drawn only when the pose moves it.
+    let mut eyes = Vec::new();
+    parts::eyes(&EyeFrame(r), &mut eyes, retro, FUR);
+    if p.brows == Brows::Neutral {
+        eyes.remove(eyes.len() - 1);
+        eyes.remove(eyes.len() / 2);
+    }
+    out.append(&mut eyes);
     let wig = p.curl / 28.0;
     let muzzle = r.head_oval((0.0, 7.6), 7.4, 5.6, 32);
     edge(out, &muzzle, ink(1.0));

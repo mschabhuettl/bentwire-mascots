@@ -8,7 +8,7 @@
 //! 128 x 128 canvas, y down, before [`ZOOM`].
 
 use bentwire_convert::own::parts::{self, Body, EDGE};
-use bentwire_convert::own::pose::{Eyes, Mouth, Pose, REST, bezier, dir};
+use bentwire_convert::own::pose::{Brows, Eyes, Mouth, Pose, REST, bezier, dir};
 use bentwire_convert::own::raster::{P, Role, Shape};
 
 const CX: f64 = 64.0;
@@ -283,7 +283,15 @@ pub fn shapes(p: &Pose, retro: bool) -> Vec<Shape> {
             out.push(Shape::Disc(e, 5.0 * ws, MAIN));
         }
     }
-    parts::eyes(&r, &mut out, retro, MAIN);
+    // Ferris has no eyebrows: the brow of parts::eyes (the last shape of each eye) is
+    // drawn only when the pose moves it.
+    let mut eyes = Vec::new();
+    parts::eyes(&r, &mut eyes, retro, MAIN);
+    if p.brows == Brows::Neutral {
+        eyes.remove(eyes.len() - 1);
+        eyes.remove(eyes.len() / 2);
+    }
+    out.append(&mut eyes);
     if matches!(p.eyes, Eyes::Open | Eyes::Wide) {
         let (rad, pr) = if p.eyes == Eyes::Wide {
             (5.8, 1.9)
