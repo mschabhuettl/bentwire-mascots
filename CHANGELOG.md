@@ -6,6 +6,11 @@ All notable changes to the mascots pack are documented here. The format follows
 
 ## [Unreleased]
 
+## [2027.01.0] - 2027-01-02
+
+Requires bentwire 0.13.0 or later; checked with bentwire 0.20.0. 8 characters; `tux` and
+`tux-retro` are unchanged, and the two Konqi files differ only in the licence note.
+
 ### Changed
 
 - Ferris and the Gopher no longer wear an eyebrow in neutral poses: neither mascot has
@@ -14,8 +19,8 @@ All notable changes to the mascots pack are documented here. The format follows
   interpretation" stands (the section on uploading artwork to KDE's wiki page), and that
   KDE publishes a rule for its logo and none that names its mascots.
 - The generator uses the character rig of bentwire 0.20.0, and CI checks the pack with
-  the released bentwire 0.20.0. Every `.bwc` is unchanged: it is byte-identical with the
-  one written with 0.17.0.
+  the released bentwire 0.20.0. That alone changes no `.bwc`: each was byte-identical
+  with the one written with 0.17.0.
 
 ## [2026.12.1] - 2026-12-31
 
@@ -48,6 +53,7 @@ earlier `.bwc` files are unchanged.
 First release. Requires bentwire 0.13.0 or later. Ferris, Tux and the Go gopher, each
 modern and retro, drawn anew by code.
 
-[Unreleased]: https://github.com/mschabhuettl/bentwire-mascots/compare/2026.12.1...HEAD
+[Unreleased]: https://github.com/mschabhuettl/bentwire-mascots/compare/2027.01.0...HEAD
+[2027.01.0]: https://github.com/mschabhuettl/bentwire-mascots/releases/tag/2027.01.0
 [2026.12.1]: https://github.com/mschabhuettl/bentwire-mascots/releases/tag/2026.12.1
 [2026.12.0]: https://github.com/mschabhuettl/bentwire-mascots/releases/tag/2026.12.0
