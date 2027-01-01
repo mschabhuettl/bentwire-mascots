@@ -8,6 +8,7 @@ All notable changes to the mascots pack are documented here. The format follows
 
 ### Changed
 
+- README: a section on the animations and on what each mascot does in its own way.
 - Konqi's licence note names both dates on which KDE's page was read; the README links
   KDE's rule for its logo.
 

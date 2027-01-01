@@ -27,6 +27,7 @@ traced or used as a template; the rigs follow a written description of each char
 ## Contents
 
 - [Gallery](#gallery)
+- [Animations](#animations)
 - [Licences](#licences)
 - [Not included](#not-included)
 - [Install](#install)
@@ -54,6 +55,20 @@ table are made from the `.bwc` files by bentwire's `scripts/gallery.sh` (with
 </tr>
 </table>
 <!-- gallery:end -->
+
+## Animations
+
+Every character has the 81 animations of bentwire's own characters, under the same names
+(`bentwire animations` lists them; `bentwire play Greeting` plays one), and a talking
+mouth. `./check.sh` compares the names with those of the installed bentwire. On top of
+that table each mascot moves in its own way:
+
+| Mascot | Its own touches |
+|---|---|
+| Ferris | snaps its claws on `Alert`, scuttles for the moves and as `Idle1_3`, hops with snapping claws in `Idle2_2`, droops for `Sad`, sleeps with its claws on the ground |
+| Tux | waddles in `Idle1_3`, slides on his belly for `MoveLeft` and `MoveRight`, flaps when `Surprised`, squawks on `Alert` and `GetAttention`, sleeps with his head tucked down |
+| Gopher | pops out of a burrow for `Show` and dives back for `Hide`, ducks in and peeks out in `Idle1_3`, sniffs in `Idle1_4`, pricks its ears when listening or surprised, sleeps half in its burrow |
+| Konqi | wags his tail in `Idle1_3` and when `Pleased`, hops when `Surprised`, roars on `Alert` and `GetAttention`, sleeps with his head sunk onto his scarf |
 
 ## Licences
 
