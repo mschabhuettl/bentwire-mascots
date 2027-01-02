@@ -11,8 +11,8 @@ All notable changes to the mascots pack are documented here. The format follows
 - README: a section on the animations and on what each mascot does in its own way.
 - Konqi's licence note names both dates on which KDE's page was read; the README links
   KDE's rule for its logo.
-- The generator uses the character rig of bentwire 0.20.2, and CI checks the pack with
-  the released bentwire 0.20.2. No `.bwc` changes by that.
+- The generator uses the character rig of bentwire 0.20.3, and CI checks the pack with
+  the released bentwire 0.20.3. No `.bwc` changes by that.
 
 ## [2027.01.0] - 2027-01-02
 
