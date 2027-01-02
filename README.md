@@ -15,8 +15,9 @@
 > team and the creators of the mascots do not endorse, sponsor or support bentwire or this
 > pack, and nothing here is official artwork of any of them. No wordmark of any project is
 > used and no logo is reproduced. One character needs a word on that: GIMP calls Wilber
-> its logo and its mascot. The Wilber here is a whole figure of our own, drawn without
-> looking at GIMP's logo, and it is not that logo.
+> its logo and its mascot, and welcomes versions of one's own as long as nobody pretends
+> to be the GIMP team. The Wilber here is a whole figure of our own, drawn without looking
+> at GIMP's logo; it is not that logo, not by the GIMP team and not endorsed by it.
 > If you speak for one of the projects or creators and want a character changed or
 > removed, please [open an issue](https://github.com/mschabhuettl/bentwire-mascots/issues).
 
@@ -76,6 +77,7 @@ that table each mascot moves in its own way:
 | Tux | waddles in `Idle1_3`, slides on his belly for `MoveLeft` and `MoveRight`, flaps when `Surprised`, squawks on `Alert` and `GetAttention`, sleeps with his head tucked down |
 | Gopher | pops out of a burrow for `Show` and dives back for `Hide`, ducks in and peeks out in `Idle1_3`, sniffs in `Idle1_4`, pricks its ears when listening or surprised, sleeps half in its burrow |
 | Konqi | wags his tail in `Idle1_3` and when `Pleased`, hops when `Surprised`, roars on `Alert` and `GetAttention`, sleeps with his head sunk onto his scarf |
+| Wilber | wiggles his ears in `Idle1_3` and when `Pleased` or congratulating, hops with a yip when `Surprised`, yips on `Alert` and `GetAttention`, sleeps with his ears out and down |
 
 ## Licences
 
