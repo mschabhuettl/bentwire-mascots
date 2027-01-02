@@ -173,11 +173,11 @@ Daemon, Puffy, Slonik, Glenda, Hexley and the Mozilla dinosaur 2026-12-31):
   carries no licence text or copyright line, and Duke's trademark status is unclear
   ([openjdk/duke](https://github.com/openjdk/duke)). Unsure, so left out.
 - **Kiki** (Krita): the artwork is free ("dual-licensed under GNU GPL and Creative
-  Commons BY-SA") and Krita invites fan art
+  Commons BY-SA") and Krita invites fan art "on social media"
   ([mascot page](https://krita.org/en/about/mascot/)). But her designer writes that
-  "Krita's logo and mascot are Krita's trademarks" and that the Krita Foundation owns Kiki
+  "Krita’s logo and mascot are Krita’s trademarks" and that the Krita Foundation owns Kiki
   ([forum, 2022](https://krita-artists.org/t/terms-of-use-for-the-krita-logo/46157)),
-  and the project keeps AI-made work out of its own spaces: "the Krita team doesn't
+  and the project keeps AI-made work out of its own spaces: "the Krita team doesn’t
   support AI in its current state"
   ([forum, 2023](https://krita-artists.org/t/change-in-policy-for-topics-related-to-generative-ai-tools-on-krita-artists/75230)),
   "No AI use whatsoever" in its call for artwork
