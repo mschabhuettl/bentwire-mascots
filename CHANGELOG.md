@@ -6,17 +6,26 @@ All notable changes to the mascots pack are documented here. The format follows
 
 ## [Unreleased]
 
+## [2027.01.1] - 2027-01-02
+
+Requires bentwire 0.13.0 or later; checked with bentwire 0.20.3. 10 characters; the six
+of Ferris, Tux and the Gopher are unchanged, and the two Konqi files differ only in the
+licence note.
+
 ### Added
 
 - Wilber, GIMP's mascot, as a figure of our own (`wilber`, `wilber-retro`), CC BY-SA 4.0:
   only the features GIMP's logo guidelines name in words are taken over, the rest is
-  invented; no picture of Wilber was used.
+  invented; no picture of Wilber was used. The licence note and the README say that GIMP
+  accepts no AI-generated contributions and that this figure, code written with AI
+  assistance, is not offered to GIMP.
 
 ### Changed
 
 - README: a section on the animations and on what each mascot does in its own way.
 - Konqi's licence note names both dates on which KDE's page was read; the README links
   KDE's rule for its logo.
+- README: Kiki (Krita) moves from "possible later" to "not included", with the reasons.
 - The generator uses the character rig of bentwire 0.20.3, and CI checks the pack with
   the released bentwire 0.20.3. No `.bwc` changes by that.
 
@@ -67,7 +76,8 @@ earlier `.bwc` files are unchanged.
 First release. Requires bentwire 0.13.0 or later. Ferris, Tux and the Go gopher, each
 modern and retro, drawn anew by code.
 
-[Unreleased]: https://github.com/mschabhuettl/bentwire-mascots/compare/2027.01.0...HEAD
+[Unreleased]: https://github.com/mschabhuettl/bentwire-mascots/compare/2027.01.1...HEAD
+[2027.01.1]: https://github.com/mschabhuettl/bentwire-mascots/releases/tag/2027.01.1
 [2027.01.0]: https://github.com/mschabhuettl/bentwire-mascots/releases/tag/2027.01.0
 [2026.12.1]: https://github.com/mschabhuettl/bentwire-mascots/releases/tag/2026.12.1
 [2026.12.0]: https://github.com/mschabhuettl/bentwire-mascots/releases/tag/2026.12.0

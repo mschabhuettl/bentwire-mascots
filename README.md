@@ -114,7 +114,12 @@ logo guidelines name are taken over (the grey-brown face, the eyes, the black no
 brush, the smile) and the body, ears, limbs and the place of the brush are invented.
 GIMP's page on selling GIMP still names CC BY-SA 3.0 for an earlier Wilber; the current
 version is under 4.0. No rule by GIMP that names Wilber as a trademark was found, no
-trademark register was searched, and nobody at GIMP was asked.
+trademark register was searched, and nobody at GIMP was asked. GIMP accepts no
+AI-generated contributions ("a strict no-genAI rule (be it for code, images, text…)")
+and says "We do not control what you do elsewhere"
+([developer pages](https://developer.gimp.org/core/maintainer/giving-developer-right/),
+read 2027-01-02). This figure is code written with AI assistance; it is not offered to
+GIMP and must not be submitted there.
 
 The names Rust, Linux, Go, KDE and GIMP appear only to say whose mascot a character is; the pack
 and its characters are not named after the projects.
@@ -167,10 +172,22 @@ Daemon, Puffy, Slonik, Glenda, Hexley and the Mozilla dinosaur 2026-12-31):
 - **Duke** (Java): said to be BSD-licensed since 2006, but Oracle's own Duke repository
   carries no licence text or copyright line, and Duke's trademark status is unclear
   ([openjdk/duke](https://github.com/openjdk/duke)). Unsure, so left out.
+- **Kiki** (Krita): the artwork is free ("dual-licensed under GNU GPL and Creative
+  Commons BY-SA") and Krita invites fan art
+  ([mascot page](https://krita.org/en/about/mascot/)). But her designer writes that
+  "Krita's logo and mascot are Krita's trademarks" and that the Krita Foundation owns Kiki
+  ([forum, 2022](https://krita-artists.org/t/terms-of-use-for-the-krita-logo/46157)),
+  and the project keeps AI-made work out of its own spaces: "the Krita team doesn't
+  support AI in its current state"
+  ([forum, 2023](https://krita-artists.org/t/change-in-policy-for-topics-related-to-generative-ai-tools-on-krita-artists/75230)),
+  "No AI use whatsoever" in its call for artwork
+  ([2025](https://krita-artists.org/t/call-for-artwork-for-banners-and-icons/152426)).
+  None of this forbids a fan drawing elsewhere; these rigs are written with AI
+  assistance, so Kiki is left out (read 2027-01-01 and 2027-01-02).
 
 **Possible later** (share-alike, allowed with CC BY-SA 4.0 for the character; not drawn
-yet): Katie and Kori (KDE, the same terms as Konqi), Kiki (Krita), Kate the Cyber
-Woodpecker (Kate editor).
+yet): Katie and Kori (KDE, the same terms as Konqi), Kate the Cyber Woodpecker (Kate
+editor).
 
 ## Install
 

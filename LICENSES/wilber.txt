@@ -24,6 +24,13 @@ smile. Invented here is everything else: the upright body with its lighter belly
 ears, the muzzle, the arms and feet, the place of the brush behind the ear, the
 animations, the retro rendering and the sounds. The word GIMP is not part of the figure.
 
+GIMP accepts no AI-generated contributions: "We have a strict no-genAI rule (be it for
+code, images, text…). We do not control what you do elsewhere, but please do not bring
+these tools in GIMP."
+(https://developer.gimp.org/core/maintainer/giving-developer-right/, read 2027-01-02).
+This figure is code written with AI assistance. It is not offered to GIMP and must not
+be submitted there.
+
 Attribution: Wilber, the GIMP mascot, was created by Tuomas Kuosmanen; the current
 version is by Aryeom Han with the GIMP team (CC BY-SA 4.0). Wilber in the bentwire
 mascots pack is a changed version of our own, drawn and animated by the
